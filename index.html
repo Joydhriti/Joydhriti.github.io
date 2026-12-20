@@ -151,7 +151,7 @@
       margin-bottom: 10px;
     }
 
-    #news, #activities {
+    main section[id] {
       scroll-margin-top: 9rem;
     }
 
@@ -292,7 +292,7 @@
           I am a Ph.D. student in the <a href="https://www.cs.fsu.edu/">Department of Computer Science</a> at Florida State University, where I am advised by <a href="https://www.cs.fsu.edu/~yuw/">Professor Weikuan Yu</a> in the <a href="https://www.cs.fsu.edu/~yuw/research.html">Computer Architecture and Systems Research Laboratory (CASTL)</a>.
         </p>
         <p>
-          My research focuses on parallel and distributed systems. I study how systems can exploit parallelism while limiting the cost of data movement and synchronization. My primary focus is disaggregated memory, and in collaboration with my labmates I also work on efficient inference for large language models and the simulation of dynamic quantum circuits.
+          I study parallel and distributed systems, with a focus on disaggregated memory. My research explores how to scale concurrent access to shared data while limiting the costs of data movement and synchronization. My labmates and I also work on efficient inference for large language models and the simulation of dynamic quantum circuits.
         </p>
       </section>
 
@@ -304,11 +304,11 @@
         </p>
         <h3>Efficient LLM Inference</h3>
         <p>
-          My labmates and I investigate ways to reduce the computational and memory costs of long-context LLM inference. We explore prompt compression techniques that preserve relevant information and KV-head consolidation strategies that reduce the memory footprint of the key-value (KV) cache.
+          We study two ways to reduce the cost of long-context LLM inference. We explore how to compress prompts while preserving relevant information and how to reduce the memory footprint of the key-value (KV) cache by consolidating KV heads.
         </p>
         <h3>Quantum Circuit Simulation</h3>
         <p>
-          In collaboration with my labmates, I study efficient and reproducible simulation of dynamic quantum circuits. We investigate how to share quantum states and computation across shots while preserving independent sampling. We also explore deterministic replay and low-overhead tracing to diagnose errors in parallel simulations.
+          We study how to simulate dynamic quantum circuits efficiently and reproducibly. Our work explores how to share quantum states and computation across repeated runs (shots) while preserving independent sampling. We also investigate deterministic replay and low-overhead tracing for diagnosing errors in parallel simulations.
         </p>
       </section>
 
@@ -317,7 +317,7 @@
         <ul class="news-list" tabindex="0" aria-labelledby="news-heading">
           <li><time datetime="2026-12">Dec. 2026</time>: Our paper SHiDM was accepted to IEEE IPDPS 2027. Thanks to all my coauthors!</li>
           <li><time datetime="2026-11">Nov. 2026</time>: Served as a student volunteer at <a href="https://sc26.supercomputing.org/students/student-volunteers/">SC26</a>.</li>
-          <li><time datetime="2026-09">Sept. 2026</time>: <a href="https://www.cs.fsu.edu/phd-students-in-dr-weikuan-yus-group-publish-a-paper-in-the-emnlp-main-conference/">FSU featured our paper SALT</a>, accepted to the main conference at EMNLP 2026.</li>
+          <li><time datetime="2026-09">Sept. 2026</time>: <a href="https://www.cs.fsu.edu/phd-students-in-dr-weikuan-yus-group-publish-a-paper-in-the-emnlp-main-conference/">FSU featured our paper SALT</a>, accepted to the EMNLP 2026 main track.</li>
           <li><time datetime="2026-08">Aug. 2026</time>: Presented SHiDM at the <a href="https://mug.mvapich.cse.ohio-state.edu/program/">MUG 2026 poster session</a> in Columbus, Ohio. Thanks to the organizers for the travel grant!</li>
           <li><time datetime="2026-04">Apr. 2026</time>: Passed my Ph.D. qualifying exam!</li>
           <li><time datetime="2026-03">Mar. 2026</time>: Gave a talk on SHiDM at the <a href="https://www.cs.fsu.edu/shidm-skiplist-based-efficient-disaggregated-memory-with-hybrid-delegation-april-31/">FSU Computer Science Seminar</a>.</li>
@@ -380,19 +380,18 @@
         <h3>Professional Service</h3>
         <ul class="talk-list">
           <li><strong>Student Volunteer</strong> — <a href="https://sc26.supercomputing.org/students/student-volunteers/">SC26</a>, the International Conference for High Performance Computing, Networking, Storage, and Analysis, November 2026.</li>
-        </ul>
-        <ul class="talk-list">
-          <li><strong>Student Volunteer</strong> — <a href="https://sc26.supercomputing.org/students/student-volunteers/">SC25</a>, the International Conference for High Performance Computing, Networking, Storage, and Analysis, November 2025.</li>
+          <li><strong>Student Volunteer</strong> — <a href="https://sc25.supercomputing.org/students/student-volunteers/">SC25</a>, the International Conference for High Performance Computing, Networking, Storage, and Analysis, November 2025.</li>
         </ul>
       </section>
 
       <section id="teaching">
         <h2>Teaching Experience</h2>
         <h3>Florida State University</h3>
+        <p><em>Teaching Assistant</em></p>
         <ul class="talk-list">
-          <li><strong>CIS 3250</strong> — Ethics and Computer Science <em>(Teaching Assistant)</em></li>
-          <li><strong>COP 3014 / COP 3363</strong> — Introduction to C++ Programming <em>(Teaching Assistant)</em></li>
-          <li><strong>COP 4530</strong> — Data Structures, Algorithms, and Generic Programming <em>(Teaching Assistant)</em></li>
+          <li><strong>CIS 3250</strong> — Ethics and Computer Science</li>
+          <li><strong>COP 3014 / COP 3363</strong> — Introduction to C++ Programming</li>
+          <li><strong>COP 4530</strong> — Data Structures, Algorithms, and Generic Programming</li>
         </ul>
         <h3>BRAC University</h3>
         <p><em>Lecturer (Contractual)</em></p>
