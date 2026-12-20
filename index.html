@@ -155,11 +155,48 @@
       scroll-margin-top: 9rem;
     }
 
+    #news {
+      font-size: clamp(1rem, 0.875rem + 0.2vw, 1.125rem);
+      line-height: 1.5;
+      color: #494e52;
+    }
+
+    #news-heading {
+      font-size: 1.25em;
+      line-height: 1.2;
+      margin-bottom: 0.5em;
+      padding-bottom: 0.5em;
+      border-bottom: 1px solid #f2f3f3;
+    }
+
     .news-list {
-      max-height: min(10rem, 45vh);
+      margin: 0;
+      padding: 1.5em 10px 1.5em clamp(2rem, 5vw, 50px);
+      border: 1px solid #ccc;
+      background: #f9f9f9;
+      list-style: disc outside;
+      max-height: min(12rem, 45vh);
       overflow-y: auto;
       overflow-wrap: anywhere;
-      padding-right: 12px;
+    }
+
+    .news-list li {
+      margin-bottom: 0.5em;
+    }
+
+    .news-list time {
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .news-list a {
+      color: #21758d;
+      text-decoration: underline;
+      text-underline-offset: 0.12em;
+    }
+
+    .news-list a:hover {
+      color: #154e60;
     }
 
     .news-list li:last-child {
@@ -278,12 +315,12 @@
       <section id="news">
         <h2 id="news-heading">News</h2>
         <ul class="news-list" tabindex="0" aria-labelledby="news-heading">
-          <li><strong>December 2026</strong> — Our paper SHiDM was accepted to IEEE IPDPS 2027.</li>
-          <li><strong>November 2026</strong> — I served as a student volunteer at SC26.</li>
-          <li><strong>September 2026</strong> — <a href="https://www.cs.fsu.edu/phd-students-in-dr-weikuan-yus-group-publish-a-paper-in-the-emnlp-main-conference/">FSU highlighted our paper SALT</a>, accepted to the EMNLP 2026 main conference.</li>
-          <li><strong>August 2026</strong> — I presented a poster on SHiDM at the MVAPICH User Group Conference (MUG 2026).</li>
-          <li><strong>April 2026</strong> — I passed my Ph.D. qualifying exam.</li>
-          <li><strong>March 2026</strong> — I presented SHiDM at FSU’s Computer Science Seminar.</li>
+          <li><time datetime="2026-12">Dec. 2026</time>: Our paper SHiDM was accepted to IEEE IPDPS 2027. Thanks to all my coauthors!</li>
+          <li><time datetime="2026-11">Nov. 2026</time>: Served as a student volunteer at <a href="https://sc26.supercomputing.org/students/student-volunteers/">SC26</a>.</li>
+          <li><time datetime="2026-09">Sept. 2026</time>: <a href="https://www.cs.fsu.edu/phd-students-in-dr-weikuan-yus-group-publish-a-paper-in-the-emnlp-main-conference/">FSU featured our paper SALT</a>, accepted to the main conference at EMNLP 2026.</li>
+          <li><time datetime="2026-08">Aug. 2026</time>: Presented SHiDM at the <a href="https://mug.mvapich.cse.ohio-state.edu/program/">MUG 2026 poster session</a> in Columbus, Ohio. Thanks to the organizers for the travel grant!</li>
+          <li><time datetime="2026-04">Apr. 2026</time>: Passed my Ph.D. qualifying exam!</li>
+          <li><time datetime="2026-03">Mar. 2026</time>: Gave a talk on SHiDM at the <a href="https://www.cs.fsu.edu/shidm-skiplist-based-efficient-disaggregated-memory-with-hybrid-delegation-april-31/">FSU Computer Science Seminar</a>.</li>
         </ul>
       </section>
 
