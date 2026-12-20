@@ -130,14 +130,21 @@
       margin-bottom: 42px;
     }
 
-    .research-list,
+    #research h3 {
+      margin: 1.25rem 0 0.25rem;
+      font-size: 1.0625rem;
+    }
+
+    #research p {
+      margin: 0;
+    }
+
     .news-list,
     .pub-list,
     .talk-list {
       padding-left: 22px;
     }
 
-    .research-list li,
     .news-list li,
     .talk-list li,
     .pub-list li {
@@ -245,20 +252,27 @@
       <section id="about">
         <h2>About</h2>
         <p>
-          I’m a Ph.D. student in the <a href="https://www.cs.fsu.edu/">Department of Computer Science</a> at Florida State University. I work in the <a href="https://www.cs.fsu.edu/~yuw/research.html">Computer Architecture and Systems Research Laboratory (CASTL)</a>, under the supervision of <a href="https://www.cs.fsu.edu/~yuw/">Professor Weikuan Yu</a>.
+          I am a Ph.D. student in the <a href="https://www.cs.fsu.edu/">Department of Computer Science</a> at Florida State University, where I am advised by <a href="https://www.cs.fsu.edu/~yuw/">Professor Weikuan Yu</a> in the <a href="https://www.cs.fsu.edu/~yuw/research.html">Computer Architecture and Systems Research Laboratory (CASTL)</a>.
         </p>
         <p>
-          My research focuses on distributed systems, particularly disaggregated memory. I study how to exploit parallelism across compute nodes while managing concurrent access to shared remote memory. I also collaborate on systems for efficient machine learning inference.
+          My research focuses on parallel and distributed systems. I study how systems can exploit parallelism while limiting the cost of data movement and synchronization. My primary focus is disaggregated memory, and I also work on efficient inference for large language models and the simulation of dynamic quantum circuits.
         </p>
       </section>
 
       <section id="research">
         <h2>Research Interests</h2>
-        <ul class="research-list">
-          <li><strong>Disaggregated memory.</strong> How can we reduce network round trips when accessing remote data?</li>
-          <li><strong>Concurrent indexing.</strong> How can an ordered index support many writers without slowing down point lookups and range scans?</li>
-          <li><strong>Systems for machine learning.</strong> How can we reduce the memory and computation needed to serve long-context language models?</li>
-        </ul>
+        <h3>Memory Disaggregation</h3>
+        <p>
+          I design concurrent data structures for RDMA-based systems and study how to partition work between compute and memory nodes. My work examines how synchronization, contention at network interfaces, and limited processing capacity on memory nodes constrain parallelism and resource efficiency as workloads scale.
+        </p>
+        <h3>Efficient LLM Inference</h3>
+        <p>
+          My labmates and I investigate ways to reduce the computational and memory costs of long-context LLM inference. We explore prompt compression techniques that preserve relevant information and KV-head consolidation strategies that reduce the memory footprint of the key-value (KV) cache.
+        </p>
+        <h3>Quantum Circuit Simulation</h3>
+        <p>
+          In collaboration with my labmates, I study efficient and reproducible simulation of dynamic quantum circuits. We investigate how to share quantum states and computation across shots while preserving independent sampling. We also explore deterministic replay and low-overhead tracing to diagnose errors in parallel simulations.
+        </p>
       </section>
 
       <section id="news">
@@ -329,9 +343,6 @@
         <h3>Professional Service</h3>
         <ul class="talk-list">
           <li><strong>Student Volunteer</strong> — <a href="https://sc26.supercomputing.org/students/student-volunteers/">SC26</a>, the International Conference for High Performance Computing, Networking, Storage, and Analysis, November 2026.</li>
-        </ul>
-        <ul class="talk-list">
-          <li><strong>Student Volunteer</strong> — <a href="https://sc26.supercomputing.org/students/student-volunteers/">SC25</a>, the International Conference for High Performance Computing, Networking, Storage, and Analysis, November 2025.</li>
         </ul>
       </section>
 
