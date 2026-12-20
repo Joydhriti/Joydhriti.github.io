@@ -130,13 +130,6 @@
       margin-bottom: 42px;
     }
 
-    .highlight {
-      background: var(--soft-bg);
-      border-left: 4px solid var(--link);
-      padding: 14px 18px;
-      margin: 18px 0;
-    }
-
     .research-list,
     .news-list,
     .pub-list,
@@ -144,25 +137,38 @@
       padding-left: 22px;
     }
 
+    .research-list li,
     .news-list li,
     .talk-list li,
     .pub-list li {
       margin-bottom: 10px;
     }
 
-    .pub-title {
-      font-weight: 600;
+    .news-list {
+      max-height: min(10rem, 45vh);
+      overflow-y: auto;
+      overflow-wrap: anywhere;
+      padding-right: 12px;
     }
 
-    .tag {
-      display: inline-block;
-      background: var(--soft-bg);
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 3px 10px;
-      margin: 4px 4px 4px 0;
-      font-size: 13px;
-      color: #444;
+    .news-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .news-list:focus-visible {
+      outline: 2px solid var(--link);
+      outline-offset: 4px;
+    }
+
+    @media print {
+      .news-list {
+        max-height: none;
+        overflow: visible;
+      }
+    }
+
+    .pub-title {
+      font-weight: 600;
     }
 
     footer {
@@ -233,37 +239,25 @@
       <section id="about">
         <h2>About</h2>
         <p>
-          I am a Ph.D. student in the <a href="https://www.cs.fsu.edu/" target="_blank" rel="noopener noreferrer">Department of Computer Science</a> at Florida State University. My research interests lie in computer systems, disaggregated memory, RDMA-based systems, key-value stores, distributed systems, and high-performance computing.
+          I’m a Ph.D. student in the <a href="https://www.cs.fsu.edu/">Department of Computer Science</a> at Florida State University. I work in the <a href="https://www.cs.fsu.edu/~yuw/research.html">Computer Architecture and Systems Research Laboratory (CASTL)</a>, under the supervision of <a href="https://www.cs.fsu.edu/~yuw/">Professor Weikuan Yu</a>.
         </p>
         <p>
-          I am currently working on efficient data structures and indexing mechanisms for disaggregated memory systems, with a focus on improving latency, scalability, and resource efficiency for remote-memory access workloads.
+          My research focuses on distributed systems, particularly disaggregated memory. I study how to exploit parallelism across compute nodes while managing concurrent access to shared remote memory. I also collaborate on systems for efficient machine learning inference.
         </p>
-        <div class="highlight">
-          <strong>Research focus:</strong> Disaggregated memory, RDMA, key-value stores, distributed indexing, and high-performance systems.
-        </div>
       </section>
 
       <section id="research">
         <h2>Research Interests</h2>
         <ul class="research-list">
-          <li>Disaggregated memory systems and remote memory access</li>
-          <li>RDMA-based key-value stores and distributed indexing</li>
-          <li>Hybrid index design for point and range queries</li>
-          <li>Performance characterization of distributed systems</li>
-          <li>GPU parallelization and large-scale machine learning systems</li>
+          <li><strong>Disaggregated memory.</strong> How can we reduce network round trips when accessing remote data?</li>
+          <li><strong>Concurrent indexing.</strong> How can an ordered index support many writers without slowing down point lookups and range scans?</li>
+          <li><strong>Systems for machine learning.</strong> How can we reduce the memory and computation needed to serve long-context language models?</li>
         </ul>
-        <div>
-          <span class="tag">RDMA</span>
-          <span class="tag">Disaggregated Memory</span>
-          <span class="tag">Key-Value Stores</span>
-          <span class="tag">Distributed Systems</span>
-          <span class="tag">HPC</span>
-        </div>
       </section>
 
       <section id="news">
-        <h2>News</h2>
-        <ul class="news-list">
+        <h2 id="news-heading">News</h2>
+        <ul class="news-list" tabindex="0" aria-labelledby="news-heading">
           <li><strong>May 2026:</strong> Add your latest research update here.</li>
           <li><strong>April 2026:</strong> Presented research work at the CS student seminar.</li>
           <li><strong>Spring 2026:</strong> Serving as a teaching assistant for a Computer Science course.</li>
